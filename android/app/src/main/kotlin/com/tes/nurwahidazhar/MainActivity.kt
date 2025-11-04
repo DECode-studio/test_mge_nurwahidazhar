@@ -1,4 +1,4 @@
-package nur.wahid.test_mge_nurwahidazhar
+package com.tes.nurwahidazhar
 
 import io.flutter.embedding.android.FlutterActivity
 
