@@ -74,7 +74,7 @@ class _ContentPageState extends State<ContentPage> {
         length: 2,
         child: Scaffold(
           appBar: AppBar(
-            title: const Text('Welcome, Nurwahid Azhar'),
+            title: const Text('Welcome, Nur Wahid Azhar'),
             actions: [
               IconButton(
                 icon: const Icon(Icons.logout),
